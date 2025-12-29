@@ -1,2 +1,4 @@
 env
 .ipynb_checkpoints/*-checkpoint.ipynb
+signs2-9
+*.keras
